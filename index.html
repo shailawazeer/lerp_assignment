@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2D LERP Tool — p5.js</title>
+
+    <!-- p5.js library from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Our CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>2D LERP / Tween Tool — p5.js</h1>
+
+    <!-- Instruction cards -->
+    <div class="info-row">
+      <div class="card">
+        <b>Drawing</b><br />
+        <span class="a">Left click</span> → add point to active shape<br />
+        <span class="a">Right click</span> → finish shape<br />
+        Draw <span class="a">A</span> first, then <span class="b">B</span>
+      </div>
+      <div class="card">
+        <b>Controls</b><br />
+        <span class="p">SPACE</span> → start / stop animation<br />
+        <span class="p">R</span> → reset everything<br />
+        <span class="p">A</span> / <span class="p">B</span> → switch active
+        shape
+      </div>
+      <div class="card">
+        <b>Animation</b><br />
+        t goes 0 → 1 → 0 → loop<br />
+        Slider = manual blend<br />
+        Both shapes need same point count
+      </div>
+    </div>
+
+    <!-- p5.js canvas renders here -->
+    <div id="sketch-holder"></div>
+
+    <!-- Status bar -->
+    <div id="status">
+      <span>Mode: <span id="modeSpan" class="a">Drawing A</span></span>
+      <span>A: <span id="countA" class="a">0 pts</span></span>
+      <span>B: <span id="countB" class="b">0 pts</span></span>
+      <span>t = <span id="tSpan" class="t">0.50</span></span>
+    </div>
+
+    <!-- t slider -->
+    <div class="slider-row">
+      <span class="a" style="min-width: 14px">A</span>
+      <input type="range" id="tSlider" min="0" max="100" value="50" step="1" />
+      <span class="b" style="min-width: 14px; text-align: right">B</span>
+    </div>
+
+    <!-- Our JS files (order matters!) -->
+    <script src="js/config.js"></script>
+    <script src="js/lerp.js"></script>
+    <script src="js/draw.js"></script>
+    <script src="js/input.js"></script>
+    <script src="js/sketch.js"></script>
+  </body>
+</html>

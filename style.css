@@ -1,0 +1,95 @@
+/* ═══════════════════════════════════════
+   style.css — 2D LERP Tool
+   ═══════════════════════════════════════ */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0e0e0e;
+  font-family: 'IBM Plex Mono', monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  gap: 12px;
+  min-height: 100vh;
+  color: #ccc;
+}
+
+/* ── Page title ── */
+h1 {
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #444;
+}
+
+/* ── Instruction cards row ── */
+.info-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: #141414;
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 0.62rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+.card b {
+  font-weight: 500;
+  color: #777;
+}
+
+/* colour helpers */
+.a { color: #ff5f7e; }
+.b { color: #4eb8ff; }
+.p { color: #c8ff5f; }
+
+/* ── Canvas wrapper ── */
+#sketch-holder canvas {
+  border-radius: 8px;
+  display: block;
+}
+
+/* ── Status bar ── */
+#status {
+  font-size: 0.62rem;
+  color: #333;
+  letter-spacing: 0.06em;
+}
+
+#status span {
+  margin: 0 10px;
+}
+
+#status .a { color: #ff5f7e99; }
+#status .b { color: #4eb8ff99; }
+#status .t { color: #c8ff5f; }
+
+/* ── t slider ── */
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 640px;
+  max-width: 95vw;
+  font-size: 0.6rem;
+}
+
+.slider-row input[type=range] {
+  flex: 1;
+  accent-color: #c8ff5f;
+  height: 4px;
+  cursor: pointer;
+}
